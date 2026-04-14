@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Un truquito para el scroll suave */
+html {
+  scroll-behavior: smooth;
+}
